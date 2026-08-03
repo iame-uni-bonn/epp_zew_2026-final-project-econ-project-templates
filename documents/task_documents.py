@@ -7,7 +7,7 @@ from pathlib import Path
 
 import pytask
 
-from template_project.config import DOCUMENTS, ROOT
+from mcp_project.config import DOCUMENTS, ROOT
 
 for fmt, produces in {
     "pdf": ROOT / "paper.pdf",
@@ -21,6 +21,7 @@ for fmt, produces in {
         refs: Path = DOCUMENTS / "refs.bib",
         figure: Path = DOCUMENTS / "public" / "smoking_by_marital_status.png",
         table: Path = DOCUMENTS / "tables" / "estimation_results.md",
+        dependency_table: Path = DOCUMENTS / "tables" / "dependency_summary.md",
         produces: Path = produces,
     ) -> None:
         """Compile the paper from MyST Markdown using Jupyter Book 2.0."""

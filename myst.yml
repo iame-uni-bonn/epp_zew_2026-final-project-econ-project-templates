@@ -6,10 +6,10 @@ project:
   title: EXAMPLE PROJECT
   description: Template for reproducible research projects in economics
   authors:
-    - name: JANE DOE
+    - name: Karina Kindler
       affiliations:
-        - EXAMPLE UNIVERSITY
-      email: janedoe@example-university.com
+        - University of Heidelberg
+      email: karina.kindler@zew.de
   keywords:
     - economics
     - reproducible research

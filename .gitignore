@@ -7,6 +7,10 @@
 *.pkl
 *.pickle
 
+# Raw DHS microdata (redistribution restricted by DHS data-use agreement,
+# and too large for git anyway -- see README for how to obtain locally)
+src/mcp_project/data/DHS/*.dta
+
 # Distribution / packaging
 *.egg
 *.egg-info/
